@@ -1,0 +1,3 @@
+<script lang="ts">import {site} from '$lib/config/site';
+import headingFont from '$lib/fonts/space-grotesk-latin-wght-normal.woff2?url';</script>
+<svelte:head><link rel="preload" href={headingFont} as="font" type="font/woff2" crossorigin="anonymous"/><title>{site.title}</title><meta name="description" content={site.description}/><meta name="theme-color" content="#101114"/><link rel="canonical" href={site.url}/><meta property="og:title" content={site.title}/><meta property="og:description" content={site.description}/><meta property="og:url" content={site.url}/><meta property="og:type" content="website"/><meta property="og:site_name" content="Pulso"/><meta property="og:locale" content="pt_BR"/></svelte:head>
