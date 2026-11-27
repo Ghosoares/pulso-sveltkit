@@ -1,0 +1,91 @@
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('../fonts/space-grotesk-latin-wght-normal.woff2') format('woff2');
+  font-weight: 300 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('../fonts/dm-sans-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 1000;
+  font-display: swap;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: calc(var(--nav-h) + 20px); }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 1rem/1.6 'DM Sans', sans-serif; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; font-weight: 500; line-height: 1.12; letter-spacing: -.035em; text-wrap: balance; }
+h1 { font-size: clamp(2.45rem, 5.1vw, 4.35rem); max-width: 14ch; }
+h2 { font-size: clamp(1.9rem, 3.8vw, 3.2rem); }
+h3 { font-size: 1.3rem; }
+a { color: inherit; text-decoration: none; }
+:where(a, button, input, summary):focus-visible { outline: 2px solid var(--signal-light); outline-offset: 4px; }
+.wrap { width: min(100% - 48px, 1180px); margin-inline: auto; }
+.section { padding-block: clamp(54px, 7vw, 100px); border-top: 1px solid var(--line); }
+.eyebrow { font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--silver); margin-bottom: 16px; }
+.lead { color: var(--silver); font-size: clamp(1rem, 1.8vw, 1.125rem); margin-top: 18px; max-width: 49ch; }
+.note { color: var(--silver); margin-top: 12px; font-size: .875rem; }
+.button {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px;
+  padding: 10px 20px; border: 1px solid var(--signal); border-radius: 32px;
+  background: var(--signal); color: var(--bg); font: 600 .9375rem/1.3 'DM Sans', sans-serif;
+  text-align: center;
+}
+.button:hover { background: var(--signal-light); border-color: var(--signal-light); }
+.button.ghost { background: transparent; border-color: var(--silver-noise); color: var(--text); }
+.button.ghost:hover { background: var(--surface-2); border-color: var(--text); }
+.button.small { min-height: 44px; padding-inline: 15px; font-size: .875rem; }
+header { position: sticky; top: 0; z-index: 5; background: var(--nav-bg); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.nav, .nav-right { display: flex; align-items: center; justify-content: space-between; }
+.nav { min-height: var(--nav-h); gap: 20px; }
+.logo { display: inline-flex; align-items: center; }
+.logo img { display: block; max-width: 100%; height: auto; }
+.hero { display: grid; grid-template-columns: 1.16fr 1fr; align-items: center; gap: clamp(30px, 5vw, 70px); padding-block: clamp(72px, 9vw, 140px); }
+.hero .button, .contact .button { margin-top: 26px; }
+.hero-figure { min-width: 0; background: var(--surface); padding: clamp(18px, 3vw, 36px); border-radius: 12px; }
+.hero-figure figcaption { display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 12px; color: var(--silver); font-size: .75rem; }
+.hero-figure figcaption span:nth-child(2) { color: var(--signal); }
+.audience { display: grid; grid-template-columns: 1fr 1fr; gap: 12px clamp(24px, 6vw, 88px); align-items: start; }
+.audience .eyebrow { grid-column: 1 / -1; margin-bottom: 0; }
+.audience div p, .team p, .method li p, .sample-grid p { color: var(--silver); }
+.audience div p + p { margin-top: 12px; }
+.method, .about { display: grid; grid-template-columns: 2fr 3fr; gap: clamp(30px, 6vw, 85px); }
+.method ol { margin: 0; padding: 0; list-style: none; }
+.method li { display: grid; grid-template-columns: auto 1fr auto; gap: 16px; border-top: 1px solid var(--line); padding-block: 20px; }
+.method li:last-child { border-bottom: 1px solid var(--line); }
+.method li p, .team p, .sample-grid p { margin-top: 6px; }
+.stage-number, .stage-time { color: var(--silver); font-size: .875rem; white-space: nowrap; }
+.offer-intro { margin-bottom: 26px; }
+.offers { display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; }
+.offers article { display: flex; flex-direction: column; align-items: start; padding: clamp(21px, 4vw, 36px); border-radius: 12px; background: var(--surface); }
+.offers .featured { background: var(--surface-2); }
+.offer-label { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 16px; }
+.pill { font-size: .8125rem; color: var(--silver); }
+.price { font: 500 clamp(2rem, 4vw, 3rem)/1.2 'Space Grotesk', sans-serif; margin: 20px 0 10px; }
+.price small { font: 400 .875rem 'DM Sans', sans-serif; color: var(--silver); margin-left: 8px; }
+.offer-desc { color: var(--silver); }
+.offers ul { list-style: none; padding: 0; margin: 18px 0 24px; flex-grow: 1; }
+.offers li { display: flex; gap: 10px; padding-block: 5px; }
+.offers li span { color: var(--silver); }
+.samples { margin-top: 24px; border-top: 1px solid var(--line); }
+.samples summary { cursor: pointer; padding-block: 12px; }
+.sample-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; }
+.sample-grid > div { background: var(--surface); padding: 20px; border-radius: 12px; }
+.team article { border-top: 1px solid var(--line); padding-block: 16px; }
+.contact { background: var(--surface); text-align: center; padding-block: clamp(54px, 8vw, 100px); }
+.contact .lead { margin-inline: auto; }
+footer { display: flex; justify-content: space-between; align-items: center; gap: 12px 24px; flex-wrap: wrap; padding-block: 22px; color: var(--silver); font-size: .875rem; }
+.footer-links { display: flex; gap: 16px; }
+.footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; top: -120px; left: 12px; z-index: 9; padding: 12px; background: var(--surface); }
+.skip:focus { top: 12px; }
+@media (max-width: 767px) {
+  :root { --nav-h: 64px; }
+  .wrap { width: calc(100% - 36px); }
+  .hero, .method, .about, .audience, .offers, .sample-grid { grid-template-columns: 1fr; }
+  .hero { padding-block: 48px; }
+  .nav .logo { width: clamp(85px, 25vw, 114px); flex-shrink: 0; }
+  .nav .button { font-size: .75rem; padding-inline: 9px; }
+  .method li { gap: 10px; }
+}
