@@ -28,7 +28,7 @@ npm run build
 
 ## GitHub Pages
 
-O workflow em .github/workflows/deploy.yml compila o projeto para o repositório . Para publicar, habilite **Settings → Pages → Build and deployment → GitHub Actions**. A URL esperada é https://ghosoares.github.io/pulso-sveltkit/.
+O workflow de GitHub Actions está preparado para este repositório. Para publicar, habilite **Settings → Pages → Build and deployment → GitHub Actions**. A URL esperada é https://ghosoares.github.io/pulso-sveltkit/.
 
 ## Observação
 
